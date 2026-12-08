@@ -1,0 +1,108 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-neon-autonomous-fastest-longest-line-counter-in-43f5fd25",
+  "phase": "dev",
+  "bundle_sha256": "edbdc31d91e41157c0daed8cd220c114643958e6c21890535969093c77a0f6f0",
+  "dataset_sha256": null,
+  "harness_version": "harness@ea7c8c141fcff83fbd419e3dc2e617d494187746e821832f04ad03fe821ff4fd node v26.13.1",
+  "scorer_version": "scorer@406e180980cbddbabb84392795545af3a9782bf52842c382bd1d1ed863ec50f7 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "98be03d43feb14276c74ab628af4a0423dc8e48fb9031f77075126ae0a6399fb",
+      "size": 84983
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "de43f3929e556c7dd10f3dae5f4df9b62c637d4aac2e3a88536eb0c3551948e7",
+      "size": 18680430
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "5bc6751449bee223aa816865bd23814fbae7b2741cec0cd5083a8f13e6160686",
+      "size": 22157
+    },
+    {
+      "path": "examples/input/ex1-brief.in",
+      "sha256": "924d391c158a46409fdff363063d718ea0bc00b14556f129984942af91233bbe",
+      "size": 8
+    },
+    {
+      "path": "examples/input/ex2-brief.in",
+      "sha256": "8e0f4729b1264ff1cda732169e3df2b01629dd8b77d3cdf678f4294fddd47eef",
+      "size": 10
+    },
+    {
+      "path": "examples/input/ex3-edges.in",
+      "sha256": "94be92d02821dc0c977b37c59a5dfd6cd7bd91efd4f28f77088a3dbb891870c7",
+      "size": 103
+    },
+    {
+      "path": "examples/input/p1-practice.in",
+      "sha256": "0b3abbe43abb9894de30ea9474b6c43b8fc9cf9810b69d22fcc43d2418a437aa",
+      "size": 2000006
+    },
+    {
+      "path": "examples/reference/ex1-brief.out",
+      "sha256": "ece3d232c1ca9ef8a80b6fdb1585b8f5cf653b9dd023b0521c8da64db859ffac",
+      "size": 4
+    },
+    {
+      "path": "examples/reference/ex2-brief.out",
+      "sha256": "8e426e752417be3d8fad586a3f1b24129da1d1f5b504a0201057acb0e66fdc5c",
+      "size": 4
+    },
+    {
+      "path": "examples/reference/ex3-edges.out",
+      "sha256": "37888af764cbc2145c3bf7976dce5985e0ee8ffb2b6e90d19500cbf3069da707",
+      "size": 5
+    },
+    {
+      "path": "examples/reference/manifest.json",
+      "sha256": "391f588cb2a1b97d8ab13f74cd99ccadb31f073372d04830efdff3f09617b322",
+      "size": 342
+    },
+    {
+      "path": "examples/reference/p1-practice.out",
+      "sha256": "70b72d2e8af912841fe7d065fed7f0b93b6b264a41877a2a77cb4f7dff2bd5d9",
+      "size": 8
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "01e621851a939d7b8ab51f830f8a59bd4f537f92d3a9bcf98ad690fc5b444c94",
+      "size": 22365
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "59b64f0da2b362d1350d5a7c00d31453dcc9e394850fc6ccf608b9910b38c5a3",
+      "size": 22365
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "d50546ca8fb4928fa65ff5a79dd0c4329864bc113d0b015ed2cfce133fc5d7e8",
+      "size": 3483756
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "9849995ec2b2f682265a78bdefc5b8f6ebd9935af29954f473a2df7c9b08d871",
+      "size": 85
+    },
+    {
+      "path": "program/scorer/judge.ts",
+      "sha256": "44d6042154ea1ed87931a883bac205bb96b1ec0aa5c0e3993cb17a2990832a26",
+      "size": 16762
+    },
+    {
+      "path": "program/scorer/main.ts",
+      "sha256": "0de581457f886e9cf02594fee15a01afe51c98a1c5d73124df0add5237f94090",
+      "size": 4423
+    }
+  ]
+}
